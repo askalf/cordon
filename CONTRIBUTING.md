@@ -13,8 +13,8 @@ Own Your Stack.
 
 ## Development setup
 
-cordon is a TypeScript service, run with `tsx`. You need Node.js **22** (the
-version CI uses).
+cordon is a TypeScript service, run with `tsx`. You need Node.js **22.12 or newer**
+(CI runs Node 22).
 
 ```bash
 git clone https://github.com/askalf/cordon.git

@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-cordon is a **PII-redacting LLM compliance gateway** — a drop-in proxy that sits between an app and OpenAI/Anthropic and guarantees raw PII/PHI/PCI/secrets never reach the model. It runs TypeScript directly via `tsx` (no build step). Node 22+ (relies on global `fetch`, `structuredClone`, and the regex `d` flag).
+cordon is a **PII-redacting LLM compliance gateway** — a drop-in proxy that sits between an app and OpenAI/Anthropic and guarantees raw PII/PHI/PCI/secrets never reach the model. It runs TypeScript directly via `tsx` (no build step). Node 22.12+ (relies on global `fetch`, `structuredClone`, and the regex `d` flag).
 
 It is architecturally a **near-mirror of the sibling `deja` repo** (`../deja`, an LLM caching proxy) with the spine inverted — see "Architecture" before changing the proxy/streaming/providers layers; many patterns (Fastify bootstrap, `reqParts`/hijack, adapter shape, test harness) come straight from deja.
 

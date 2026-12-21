@@ -4,6 +4,9 @@
   "private": true,
   "description": "cordon — a PII-redacting LLM compliance gateway. OpenAI/Anthropic-compatible. \"own your prompts — PII never leaves your perimeter.\"",
   "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
   "license": "MIT",
   "author": "Sprayberry Labs",
   "homepage": "https://github.com/askalf/cordon#readme",
