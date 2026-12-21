@@ -48,6 +48,6 @@ body:
     id: env
     attributes:
       label: OS and Node version
-      placeholder: 'macOS 15.2, node 22.11.0'
+      placeholder: 'macOS 15.2, node 22.12.0'
     validations:
       required: true

@@ -10,7 +10,7 @@
 //
 // (This file is intentionally `.js`, not `.mjs`: OpenSSF Scorecard's Fuzzing check
 // only greps *.js/*.ts for the fast-check import. ESM regardless, via type:module.)
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { runAll, detector } from "./src/detect/index.ts";
 import { luhn, abaRouting } from "./src/detect/validators.ts";
 import { Vault } from "./src/redact/vault.ts";

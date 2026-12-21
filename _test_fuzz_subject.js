@@ -8,7 +8,7 @@
 //   - parsing and matching are total on byte soup.
 // Run inside the battery (npm test) or: node --import tsx _test_fuzz_subject.js
 // CORDON_FUZZ_RUNS deepens the search (default 75 runs per property).
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { parseSubjectHeader, compileSubjects, withSubjects, subjectSpans, egressViolations, SubjectError } from "./src/subject.ts";
 import { detector } from "./src/detect/index.ts";
 import { Vault } from "./src/redact/vault.ts";

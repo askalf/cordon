@@ -13,7 +13,7 @@
 // one-word names, hyphens and apostrophes, accents, initials, every common phone spelling.
 // Run inside the battery (npm test) or: node --import tsx _test_replay.mjs
 // CORDON_FUZZ_RUNS deepens the generated part (default 75 runs per property).
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { parseSubjectHeader, compileSubjects, withSubjects, egressViolations } from "./src/subject.ts";
 import { detector } from "./src/detect/index.ts";
 import { Vault } from "./src/redact/vault.ts";
