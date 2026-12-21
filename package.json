@@ -43,7 +43,7 @@
     "esbuild": "0.28.2",
     "fast-check": "^4.11.0",
     "tsx": "^4.23.16",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "optionalDependencies": {
     "@tesseract.js-data/eng": "1.0.0",
