@@ -35,7 +35,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "fastify": "^5.12.9"
+    "fastify": "^5.12.10"
   },
   "devDependencies": {
     "@jazzer.js/core": "4.0.0",
